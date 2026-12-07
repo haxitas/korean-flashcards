@@ -7558,6 +7558,438 @@
         "review_note_ja": null,
         "example": null
       }
+    },
+    {
+      "id": "f86e08cd-ed13-4b5a-b247-e6af391f2cd4",
+      "content": {
+        "kind": "word",
+        "korean": "소고기",
+        "reading_kana": "ソゴギ",
+        "meaning_ja": "牛肉",
+        "meaning_en": "beef",
+        "surface_form": "소고기",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "소고기를 먹어요.",
+          "ja": "牛肉を食べます。",
+          "en": "I eat beef.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "dac8ec9e-bbf4-4145-bb6b-500c78ae675f",
+      "content": {
+        "kind": "word",
+        "korean": "약",
+        "reading_kana": "ヤク",
+        "meaning_ja": "薬",
+        "meaning_en": "medicine",
+        "surface_form": "약",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "약을 먹어요.",
+          "ja": "薬を飲みます。",
+          "en": "I take medicine.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "164f7e33-b4f1-4b10-a6f8-ea4fcd2d8708",
+      "content": {
+        "kind": "word",
+        "korean": "시키다",
+        "reading_kana": "シキダ",
+        "meaning_ja": "注文する",
+        "meaning_en": "to order",
+        "surface_form": "시키다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "불고기를 시켜요.",
+          "ja": "プルコギを注文します。",
+          "en": "I order bulgogi.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "52c42d22-c62b-46c7-9fb9-5d7c73c32caa",
+      "content": {
+        "kind": "word",
+        "korean": "맛없다",
+        "reading_kana": "マドプタ",
+        "meaning_ja": "おいしくない",
+        "meaning_en": "to be tasteless; not delicious",
+        "surface_form": "맛없다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "이 국은 맛없어요.",
+          "ja": "このスープはおいしくないです。",
+          "en": "This soup doesn't taste good.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "c278af08-2ee7-4797-a49a-01be05f515d7",
+      "content": {
+        "kind": "word",
+        "korean": "비빔밥",
+        "reading_kana": "ピビムパプ",
+        "meaning_ja": "ビビンバ",
+        "meaning_en": "bibimbap (mixed rice)",
+        "surface_form": "비빔밥",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "비빔밥을 먹어요.",
+          "ja": "ビビンバを食べます。",
+          "en": "I eat bibimbap.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "b63d38ce-6edb-480b-bb60-e169b04f73c9",
+      "content": {
+        "kind": "word",
+        "korean": "국",
+        "reading_kana": "クク",
+        "meaning_ja": "スープ・汁",
+        "meaning_en": "soup",
+        "surface_form": "국",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": "「国」の국とは別語義。韓国料理の汁物・スープ。",
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "국을 먹어요.",
+          "ja": "スープを食べます。",
+          "en": "I eat soup.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "7dd5a20d-b8fd-422f-9fb5-1d07c2091271",
+      "content": {
+        "kind": "word",
+        "korean": "아침",
+        "reading_kana": "アチム",
+        "meaning_ja": "朝食・朝",
+        "meaning_en": "breakfast; morning",
+        "surface_form": "아침",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "아침을 먹어요.",
+          "ja": "朝食を食べます。",
+          "en": "I eat breakfast.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "fc3af3ea-d7a0-4c86-861a-e8bfd3c44e9f",
+      "content": {
+        "kind": "word",
+        "korean": "주스",
+        "reading_kana": "チュス",
+        "meaning_ja": "ジュース",
+        "meaning_en": "juice",
+        "surface_form": "주스",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "주스를 마셔요.",
+          "ja": "ジュースを飲みます。",
+          "en": "I drink juice.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "6811654e-2a27-4b0c-ade0-978738d21863",
+      "content": {
+        "kind": "word",
+        "korean": "차",
+        "reading_kana": "チャ",
+        "meaning_ja": "お茶",
+        "meaning_en": "tea",
+        "surface_form": "차",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "차를 마셔요.",
+          "ja": "お茶を飲みます。",
+          "en": "I drink tea.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "42776bad-ee64-44a2-a22f-55151cf49f4b",
+      "content": {
+        "kind": "word",
+        "korean": "소금",
+        "reading_kana": "ソグム",
+        "meaning_ja": "塩",
+        "meaning_en": "salt",
+        "surface_form": "소금",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "소금을 넣어요.",
+          "ja": "塩を入れます。",
+          "en": "I add salt.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "1e9344a6-105b-489b-baf5-1c9b122ac80c",
+      "content": {
+        "kind": "word",
+        "korean": "입다",
+        "reading_kana": "イプタ",
+        "meaning_ja": "着る",
+        "meaning_en": "to wear (clothes)",
+        "surface_form": "입다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "옷을 입어요.",
+          "ja": "服を着ます。",
+          "en": "I put on clothes.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "34be45a2-c095-4584-a909-adcc7a4d787e",
+      "content": {
+        "kind": "word",
+        "korean": "벗다",
+        "reading_kana": "ポッタ",
+        "meaning_ja": "脱ぐ・外す",
+        "meaning_en": "to take off (clothes)",
+        "surface_form": "벗다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "옷을 벗어요.",
+          "ja": "服を脱ぎます。",
+          "en": "I take off my clothes.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "cd9d2190-8cc1-436c-b1e9-5add0c9604b4",
+      "content": {
+        "kind": "word",
+        "korean": "속옷",
+        "reading_kana": "ソゴッ",
+        "meaning_ja": "下着・肌着",
+        "meaning_en": "underwear",
+        "surface_form": "속옷",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "속옷을 입어요.",
+          "ja": "肌着を着ます。",
+          "en": "I wear underwear.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "4dfd3a2c-c0d0-45ec-9806-8114492d8bff",
+      "content": {
+        "kind": "word",
+        "korean": "바지",
+        "reading_kana": "パジ",
+        "meaning_ja": "ズボン",
+        "meaning_en": "pants; trousers",
+        "surface_form": "바지",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "바지를 입어요.",
+          "ja": "ズボンを履きます。",
+          "en": "I wear pants.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "4fe4ce2b-928d-4c5c-8a66-ceaf3a0f68da",
+      "content": {
+        "kind": "word",
+        "korean": "안경",
+        "reading_kana": "アンギョン",
+        "meaning_ja": "メガネ",
+        "meaning_en": "glasses",
+        "surface_form": "안경",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "안경을 써요.",
+          "ja": "メガネをかけます。",
+          "en": "I wear glasses.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "013e5625-b358-4dd8-975f-5256f6cd9bba",
+      "content": {
+        "kind": "word",
+        "korean": "신다",
+        "reading_kana": "シンタ",
+        "meaning_ja": "履く",
+        "meaning_en": "to wear (footwear)",
+        "surface_form": "신다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "신발을 신어요.",
+          "ja": "靴を履きます。",
+          "en": "I put on shoes.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "987b67a4-6f39-40c9-9fb9-6bdcfb9c844e",
+      "content": {
+        "kind": "word",
+        "korean": "신발",
+        "reading_kana": "シンバル",
+        "meaning_ja": "靴",
+        "meaning_en": "shoes",
+        "surface_form": "신발",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "이 신발은 편해요.",
+          "ja": "この靴は楽です。",
+          "en": "These shoes are comfortable.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "5b27b4c9-6968-45fb-a1f1-d924a7969077",
+      "content": {
+        "kind": "word",
+        "korean": "양말",
+        "reading_kana": "ヤンマル",
+        "meaning_ja": "靴下",
+        "meaning_en": "socks",
+        "surface_form": "양말",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "양말을 신어요.",
+          "ja": "靴下を履きます。",
+          "en": "I wear socks.",
+          "origin": "generated"
+        }
+      }
     }
   ],
   "decks": [
@@ -7653,6 +8085,20 @@
         "動画の表示ハングルと意味を確認して採録。音声そのものの照合は未実施。カナは発音の近似で、発音変化に必要な補足を加えています。",
         "字母だけの練習、意味のない音節練習、宣伝は除外。動画を全フレーム確認した完全な語彙一覧ではありません。",
         "애기は動画に出る非標準の口語表記を保持。쓰다・따르다・학は動画に示された語義ごとに分けています。"
+      ]
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "meta": {
+        "title": "食べ物・飲み物・ファッション｜教科書 DAY01〜04",
+        "source_title": null,
+        "source_url": null,
+        "description_ja": "琥珀が使っている韓国語教科書のDAY01〜04（食べ物①、食べ物②、飲み物・調味料、ファッション）の見出し語43語を収録。各DAYのメイン単語のみで、活用形や例文はカードにしていない。"
+      },
+      "warnings": [
+        "教科書の見開き写真（ユーザー提供）から見出し語と訳を転記した。写真で確認できない情報は補っていない。",
+        "カタカナは見出し語の発音を近似する補助で、発音変化は既存カードの表記慣例に合わせた。",
+        "국（スープ・汁）は既存の국（国）とは別語義のため新規カードにした。저녁・쓰다（かぶる・かける）は既存カードを再利用している。"
       ]
     }
   ],
@@ -16674,6 +17120,999 @@
         "needs_review": false,
         "review_note_ja": null,
         "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__e45a8716-ac7c-4947-b9fc-fbad9d3c4c8b",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "e45a8716-ac7c-4947-b9fc-fbad9d3c4c8b",
+      "source_card": {
+        "kind": "word",
+        "korean": "먹다",
+        "reading_kana": "モクッタ",
+        "meaning_ja": "食べる",
+        "meaning_en": "to eat",
+        "surface_form": "먹다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__c0be56ad-5335-441e-8b7c-e0942f221441",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "c0be56ad-5335-441e-8b7c-e0942f221441",
+      "source_card": {
+        "kind": "word",
+        "korean": "밥",
+        "reading_kana": "パプ",
+        "meaning_ja": "ご飯",
+        "meaning_en": "cooked rice; meal",
+        "surface_form": "밥",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__2410d478-8202-46ce-be76-f2b15afa4d1a",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "2410d478-8202-46ce-be76-f2b15afa4d1a",
+      "source_card": {
+        "kind": "word",
+        "korean": "빵",
+        "reading_kana": "パン",
+        "meaning_ja": "パン",
+        "meaning_en": "bread",
+        "surface_form": "빵",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__77e0c3cc-7da2-426c-992e-a56952b4f657",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "77e0c3cc-7da2-426c-992e-a56952b4f657",
+      "source_card": {
+        "kind": "word",
+        "korean": "고기",
+        "reading_kana": "コギ",
+        "meaning_ja": "肉",
+        "meaning_en": "meat",
+        "surface_form": "고기",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__f86e08cd-ed13-4b5a-b247-e6af391f2cd4",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "f86e08cd-ed13-4b5a-b247-e6af391f2cd4",
+      "source_card": {
+        "kind": "word",
+        "korean": "소고기",
+        "reading_kana": "ソゴギ",
+        "meaning_ja": "牛肉",
+        "meaning_en": "beef",
+        "surface_form": "소고기",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "소고기를 먹어요.",
+          "ja": "牛肉を食べます。",
+          "en": "I eat beef.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__260ed8a2-ce76-485e-a29f-a007e9eb4bf5",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "260ed8a2-ce76-485e-a29f-a007e9eb4bf5",
+      "source_card": {
+        "kind": "word",
+        "korean": "생선",
+        "reading_kana": "センソン",
+        "meaning_ja": "魚",
+        "meaning_en": "fish (as food)",
+        "surface_form": "생선",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__abb7de68-c9d0-4f7e-b75c-a5d60979301d",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "abb7de68-c9d0-4f7e-b75c-a5d60979301d",
+      "source_card": {
+        "kind": "word",
+        "korean": "김치",
+        "reading_kana": "キムチ",
+        "meaning_ja": "キムチ",
+        "meaning_en": "kimchi",
+        "surface_form": "김치",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__61118e1e-486f-43e0-97ae-04c5dcf67821",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "61118e1e-486f-43e0-97ae-04c5dcf67821",
+      "source_card": {
+        "kind": "word",
+        "korean": "고추",
+        "reading_kana": "コチュ",
+        "meaning_ja": "唐辛子",
+        "meaning_en": "chili pepper",
+        "surface_form": "고추",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__59cbbdb2-1f9d-4d98-8c61-ffc80c287999",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "59cbbdb2-1f9d-4d98-8c61-ffc80c287999",
+      "source_card": {
+        "kind": "word",
+        "korean": "과일",
+        "reading_kana": "クァイル",
+        "meaning_ja": "果物",
+        "meaning_en": "fruit",
+        "surface_form": "과일",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__39d59822-d99f-4788-92fe-3d6be15aebc2",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "39d59822-d99f-4788-92fe-3d6be15aebc2",
+      "source_card": {
+        "kind": "word",
+        "korean": "사과",
+        "reading_kana": "サグァ",
+        "meaning_ja": "リンゴ",
+        "meaning_en": "apple",
+        "surface_form": "사과",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__dac8ec9e-bbf4-4145-bb6b-500c78ae675f",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "dac8ec9e-bbf4-4145-bb6b-500c78ae675f",
+      "source_card": {
+        "kind": "word",
+        "korean": "약",
+        "reading_kana": "ヤク",
+        "meaning_ja": "薬",
+        "meaning_en": "medicine",
+        "surface_form": "약",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "약을 먹어요.",
+          "ja": "薬を飲みます。",
+          "en": "I take medicine.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__164f7e33-b4f1-4b10-a6f8-ea4fcd2d8708",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "164f7e33-b4f1-4b10-a6f8-ea4fcd2d8708",
+      "source_card": {
+        "kind": "word",
+        "korean": "시키다",
+        "reading_kana": "シキダ",
+        "meaning_ja": "注文する",
+        "meaning_en": "to order",
+        "surface_form": "시키다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "불고기를 시켜요.",
+          "ja": "プルコギを注文します。",
+          "en": "I order bulgogi.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__d164735a-cf6d-47b1-911e-8cbce5a22ed5",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "d164735a-cf6d-47b1-911e-8cbce5a22ed5",
+      "source_card": {
+        "kind": "word",
+        "korean": "맛",
+        "reading_kana": "マッ",
+        "meaning_ja": "味",
+        "meaning_en": "taste; flavor",
+        "surface_form": "맛",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__fb5d40e7-7a14-4ed3-9109-89cebd824592",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "fb5d40e7-7a14-4ed3-9109-89cebd824592",
+      "source_card": {
+        "kind": "word",
+        "korean": "맛있다",
+        "reading_kana": "マシッタ",
+        "meaning_ja": "おいしい",
+        "meaning_en": "to be delicious",
+        "surface_form": "맛있다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__52c42d22-c62b-46c7-9fb9-5d7c73c32caa",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "52c42d22-c62b-46c7-9fb9-5d7c73c32caa",
+      "source_card": {
+        "kind": "word",
+        "korean": "맛없다",
+        "reading_kana": "マドプタ",
+        "meaning_ja": "おいしくない",
+        "meaning_en": "to be tasteless; not delicious",
+        "surface_form": "맛없다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "이 국은 맛없어요.",
+          "ja": "このスープはおいしくないです。",
+          "en": "This soup doesn't taste good.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__b54acea1-3156-4b68-b65c-3cd705c70c7a",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "b54acea1-3156-4b68-b65c-3cd705c70c7a",
+      "source_card": {
+        "kind": "word",
+        "korean": "냉면",
+        "reading_kana": "ネンミョン",
+        "meaning_ja": "冷麺",
+        "meaning_en": "cold noodles",
+        "surface_form": "냉면",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__c278af08-2ee7-4797-a49a-01be05f515d7",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "c278af08-2ee7-4797-a49a-01be05f515d7",
+      "source_card": {
+        "kind": "word",
+        "korean": "비빔밥",
+        "reading_kana": "ピビムパプ",
+        "meaning_ja": "ビビンバ",
+        "meaning_en": "bibimbap (mixed rice)",
+        "surface_form": "비빔밥",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "비빔밥을 먹어요.",
+          "ja": "ビビンバを食べます。",
+          "en": "I eat bibimbap.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__6086ed97-92fd-4fcc-823d-cd21d9ebd833",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "6086ed97-92fd-4fcc-823d-cd21d9ebd833",
+      "source_card": {
+        "kind": "word",
+        "korean": "불고기",
+        "reading_kana": "プルゴギ",
+        "meaning_ja": "プルコギ",
+        "meaning_en": "bulgogi; marinated grilled beef",
+        "surface_form": "불고기",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__b63d38ce-6edb-480b-bb60-e169b04f73c9",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "b63d38ce-6edb-480b-bb60-e169b04f73c9",
+      "source_card": {
+        "kind": "word",
+        "korean": "국",
+        "reading_kana": "クク",
+        "meaning_ja": "スープ・汁",
+        "meaning_en": "soup",
+        "surface_form": "국",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": "「国」の국とは別語義。韓国料理の汁物・スープ。",
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "국을 먹어요.",
+          "ja": "スープを食べます。",
+          "en": "I eat soup.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__7dd5a20d-b8fd-422f-9fb5-1d07c2091271",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "7dd5a20d-b8fd-422f-9fb5-1d07c2091271",
+      "source_card": {
+        "kind": "word",
+        "korean": "아침",
+        "reading_kana": "アチム",
+        "meaning_ja": "朝食・朝",
+        "meaning_en": "breakfast; morning",
+        "surface_form": "아침",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "아침을 먹어요.",
+          "ja": "朝食を食べます。",
+          "en": "I eat breakfast.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__fbd4a30e-acdd-4647-aae9-e8be2b094ed2",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "fbd4a30e-acdd-4647-aae9-e8be2b094ed2",
+      "source_card": {
+        "kind": "word",
+        "korean": "저녁",
+        "reading_kana": "チョニョク",
+        "meaning_ja": "夕食・夕方",
+        "meaning_en": "dinner; evening",
+        "surface_form": "저녁",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__94065c56-5e94-410c-8daa-dd9660291e46",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "94065c56-5e94-410c-8daa-dd9660291e46",
+      "source_card": {
+        "kind": "word",
+        "korean": "마시다",
+        "reading_kana": "マシダ",
+        "meaning_ja": "飲む",
+        "meaning_en": "to drink",
+        "surface_form": "마시다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__b752775c-5a6b-49ca-baf9-d53e47eaf0fc",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "b752775c-5a6b-49ca-baf9-d53e47eaf0fc",
+      "source_card": {
+        "kind": "word",
+        "korean": "물",
+        "reading_kana": "ムル",
+        "meaning_ja": "水",
+        "meaning_en": "water",
+        "surface_form": "물",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__fc3af3ea-d7a0-4c86-861a-e8bfd3c44e9f",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "fc3af3ea-d7a0-4c86-861a-e8bfd3c44e9f",
+      "source_card": {
+        "kind": "word",
+        "korean": "주스",
+        "reading_kana": "チュス",
+        "meaning_ja": "ジュース",
+        "meaning_en": "juice",
+        "surface_form": "주스",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "주스를 마셔요.",
+          "ja": "ジュースを飲みます。",
+          "en": "I drink juice.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__6811654e-2a27-4b0c-ade0-978738d21863",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "6811654e-2a27-4b0c-ade0-978738d21863",
+      "source_card": {
+        "kind": "word",
+        "korean": "차",
+        "reading_kana": "チャ",
+        "meaning_ja": "お茶",
+        "meaning_en": "tea",
+        "surface_form": "차",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "차를 마셔요.",
+          "ja": "お茶を飲みます。",
+          "en": "I drink tea.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__8ffdb946-341d-4e13-944c-478b9f9e99ed",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "8ffdb946-341d-4e13-944c-478b9f9e99ed",
+      "source_card": {
+        "kind": "word",
+        "korean": "우유",
+        "reading_kana": "ウユ",
+        "meaning_ja": "牛乳",
+        "meaning_en": "milk",
+        "surface_form": "우유",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__81f6e79d-86b3-414b-bb4b-8c61d8444fd9",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "81f6e79d-86b3-414b-bb4b-8c61d8444fd9",
+      "source_card": {
+        "kind": "word",
+        "korean": "커피",
+        "reading_kana": "コピ",
+        "meaning_ja": "コーヒー",
+        "meaning_en": "coffee",
+        "surface_form": "커피",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__d2cfe4a4-9c70-4e8f-95c9-ab92b80c157e",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "d2cfe4a4-9c70-4e8f-95c9-ab92b80c157e",
+      "source_card": {
+        "kind": "word",
+        "korean": "술",
+        "reading_kana": "スル",
+        "meaning_ja": "酒",
+        "meaning_en": "alcoholic drink",
+        "surface_form": "술",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__3418f5d3-e5ea-4b1c-bb37-83a2854a6fcb",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "3418f5d3-e5ea-4b1c-bb37-83a2854a6fcb",
+      "source_card": {
+        "kind": "word",
+        "korean": "넣다",
+        "reading_kana": "ノタ",
+        "meaning_ja": "入れる",
+        "meaning_en": "to put in",
+        "surface_form": "넣다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__bf428d8e-b11b-4dcf-a631-39f594c99261",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "bf428d8e-b11b-4dcf-a631-39f594c99261",
+      "source_card": {
+        "kind": "word",
+        "korean": "설탕",
+        "reading_kana": "ソルタン",
+        "meaning_ja": "砂糖",
+        "meaning_en": "sugar",
+        "surface_form": "설탕",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__42776bad-ee64-44a2-a22f-55151cf49f4b",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "42776bad-ee64-44a2-a22f-55151cf49f4b",
+      "source_card": {
+        "kind": "word",
+        "korean": "소금",
+        "reading_kana": "ソグム",
+        "meaning_ja": "塩",
+        "meaning_en": "salt",
+        "surface_form": "소금",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "소금을 넣어요.",
+          "ja": "塩を入れます。",
+          "en": "I add salt.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__1e9344a6-105b-489b-baf5-1c9b122ac80c",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "1e9344a6-105b-489b-baf5-1c9b122ac80c",
+      "source_card": {
+        "kind": "word",
+        "korean": "입다",
+        "reading_kana": "イプタ",
+        "meaning_ja": "着る",
+        "meaning_en": "to wear (clothes)",
+        "surface_form": "입다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "옷을 입어요.",
+          "ja": "服を着ます。",
+          "en": "I put on clothes.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__34be45a2-c095-4584-a909-adcc7a4d787e",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "34be45a2-c095-4584-a909-adcc7a4d787e",
+      "source_card": {
+        "kind": "word",
+        "korean": "벗다",
+        "reading_kana": "ポッタ",
+        "meaning_ja": "脱ぐ・外す",
+        "meaning_en": "to take off (clothes)",
+        "surface_form": "벗다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "옷을 벗어요.",
+          "ja": "服を脱ぎます。",
+          "en": "I take off my clothes.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__343b2d71-a3ba-4fe9-95fd-ad4872165b89",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "343b2d71-a3ba-4fe9-95fd-ad4872165b89",
+      "source_card": {
+        "kind": "word",
+        "korean": "옷",
+        "reading_kana": "オッ",
+        "meaning_ja": "服",
+        "meaning_en": "clothes",
+        "surface_form": "옷",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__cd9d2190-8cc1-436c-b1e9-5add0c9604b4",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "cd9d2190-8cc1-436c-b1e9-5add0c9604b4",
+      "source_card": {
+        "kind": "word",
+        "korean": "속옷",
+        "reading_kana": "ソゴッ",
+        "meaning_ja": "下着・肌着",
+        "meaning_en": "underwear",
+        "surface_form": "속옷",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "속옷을 입어요.",
+          "ja": "肌着を着ます。",
+          "en": "I wear underwear.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__9e8fbc2b-3f5e-416e-acde-a4f5d6d70ac6",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "9e8fbc2b-3f5e-416e-acde-a4f5d6d70ac6",
+      "source_card": {
+        "kind": "word",
+        "korean": "치마",
+        "reading_kana": "チマ",
+        "meaning_ja": "スカート",
+        "meaning_en": "skirt",
+        "surface_form": "치마",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__4dfd3a2c-c0d0-45ec-9806-8114492d8bff",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "4dfd3a2c-c0d0-45ec-9806-8114492d8bff",
+      "source_card": {
+        "kind": "word",
+        "korean": "바지",
+        "reading_kana": "パジ",
+        "meaning_ja": "ズボン",
+        "meaning_en": "pants; trousers",
+        "surface_form": "바지",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "바지를 입어요.",
+          "ja": "ズボンを履きます。",
+          "en": "I wear pants.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__d0a908ae-4932-4a65-af84-27fe33f2b098",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "d0a908ae-4932-4a65-af84-27fe33f2b098",
+      "source_card": {
+        "kind": "word",
+        "korean": "쓰다",
+        "reading_kana": "ッスダ",
+        "meaning_ja": "かける・かぶる",
+        "meaning_en": "to wear (a hat, glasses)",
+        "surface_form": "쓰다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__4fe4ce2b-928d-4c5c-8a66-ceaf3a0f68da",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "4fe4ce2b-928d-4c5c-8a66-ceaf3a0f68da",
+      "source_card": {
+        "kind": "word",
+        "korean": "안경",
+        "reading_kana": "アンギョン",
+        "meaning_ja": "メガネ",
+        "meaning_en": "glasses",
+        "surface_form": "안경",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "안경을 써요.",
+          "ja": "メガネをかけます。",
+          "en": "I wear glasses.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__013e5625-b358-4dd8-975f-5256f6cd9bba",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "013e5625-b358-4dd8-975f-5256f6cd9bba",
+      "source_card": {
+        "kind": "word",
+        "korean": "신다",
+        "reading_kana": "シンタ",
+        "meaning_ja": "履く",
+        "meaning_en": "to wear (footwear)",
+        "surface_form": "신다",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "신발을 신어요.",
+          "ja": "靴を履きます。",
+          "en": "I put on shoes.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__987b67a4-6f39-40c9-9fb9-6bdcfb9c844e",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "987b67a4-6f39-40c9-9fb9-6bdcfb9c844e",
+      "source_card": {
+        "kind": "word",
+        "korean": "신발",
+        "reading_kana": "シンバル",
+        "meaning_ja": "靴",
+        "meaning_en": "shoes",
+        "surface_form": "신발",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "이 신발은 편해요.",
+          "ja": "この靴は楽です。",
+          "en": "These shoes are comfortable.",
+          "origin": "generated"
+        }
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__f601f476-34c4-4dd9-b99f-3c16c11b39c8",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "f601f476-34c4-4dd9-b99f-3c16c11b39c8",
+      "source_card": {
+        "kind": "word",
+        "korean": "구두",
+        "reading_kana": "クドゥ",
+        "meaning_ja": "革靴",
+        "meaning_en": "dress shoes",
+        "surface_form": "구두",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": null
+      }
+    },
+    {
+      "id": "ddea228c-79a1-4b51-b963-b851e386ca47__5b27b4c9-6968-45fb-a1f1-d924a7969077",
+      "deck_id": "ddea228c-79a1-4b51-b963-b851e386ca47",
+      "card_id": "5b27b4c9-6968-45fb-a1f1-d924a7969077",
+      "source_card": {
+        "kind": "word",
+        "korean": "양말",
+        "reading_kana": "ヤンマル",
+        "meaning_ja": "靴下",
+        "meaning_en": "socks",
+        "surface_form": "양말",
+        "pronunciation_hangul": null,
+        "romanization": null,
+        "ipa": null,
+        "pronunciation_note_ja": null,
+        "note_ja": null,
+        "needs_review": false,
+        "review_note_ja": null,
+        "example": {
+          "ko": "양말을 신어요.",
+          "ja": "靴下を履きます。",
+          "en": "I wear socks.",
+          "origin": "generated"
+        }
       }
     }
   ]
